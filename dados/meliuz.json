@@ -23,8 +23,17 @@
   "lido_em": "2026-11-28"
  },
  "KaBuM!": {
-  "base": 1.0,
-  "tiers": [],
+  "base": 10.0,
+  "tiers": [
+   [
+    "Todos os produtos da marca própria KaBuM! - Husky e KBM Smart",
+    10.0
+   ],
+   [
+    "Demais categorias",
+    1.0
+   ]
+  ],
   "lido_em": "2026-11-28"
  },
  "Americanas": {
