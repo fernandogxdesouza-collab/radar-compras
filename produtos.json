@@ -2,32 +2,6 @@
   "alvo_historico_minimo_dias": 7,
   "produtos": [
     {
-      "id": "amazfit-bip-6",
-      "nome": "Smartwatch Amazfit Bip 6 (GPS, AMOLED, 5 ATM)",
-      "buscas": [
-        "amazfit bip 6"
-      ],
-      "exige": [
-        "amazfit",
-        "bip 6"
-      ],
-      "exclui": [
-        "pulseira",
-        "película",
-        "pelicula",
-        "capa",
-        "carregador",
-        "cabo",
-        "protetor",
-        "case",
-        "bumper",
-        "strap"
-      ],
-      "unidade": null,
-      "preco_alvo": null,
-      "categoria": "geral"
-    },
-    {
       "id": "redstone-1-7l",
       "nome": "Frigideira Philco Redstone 1,7 L (PPH240AFR)",
       "buscas": [
