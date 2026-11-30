@@ -34,14 +34,14 @@
       ]
     },
     {
-      "id": "escova-de-dentes",
-      "nome": "Escova de dentes",
+      "id": "detergente-ype",
+      "nome": "Detergente Ypê",
       "buscas": [
-        "Escova de dentes"
+        "Detergente Ypê"
       ],
       "exige": [
-        "escova",
-        "dentes"
+        "detergente",
+        "ype"
       ],
       "exclui": [],
       "unidade": null,
