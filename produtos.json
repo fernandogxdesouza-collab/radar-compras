@@ -110,23 +110,6 @@
       "preco_alvo": null
     },
     {
-      "id": "fone-de-ouvido-philips-tae2146",
-      "nome": "Fone de ouvido Philips TAE2146",
-      "buscas": [
-        "Fone de ouvido Philips TAE2146"
-      ],
-      "exige": [
-        "fone",
-        "ouvido",
-        "philips",
-        "tae2146"
-      ],
-      "exclui": [],
-      "unidade": null,
-      "categoria": "geral",
-      "preco_alvo": null
-    },
-    {
       "id": "galaxy-buds-core",
       "nome": "Galaxy buds core",
       "buscas": [
