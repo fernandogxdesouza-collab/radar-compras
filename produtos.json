@@ -49,13 +49,13 @@
       "preco_alvo": null
     },
     {
-      "id": "aveia",
-      "nome": "Aveia",
+      "id": "oleo",
+      "nome": "Óleo",
       "buscas": [
-        "Aveia"
+        "Óleo"
       ],
       "exige": [
-        "aveia"
+        "oleo"
       ],
       "exclui": [],
       "unidade": null,
