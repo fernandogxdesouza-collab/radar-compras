@@ -294,6 +294,12 @@
     "preco": 109.9,
     "loja": "Mercado Livre",
     "titulo": "Frigideira Philco Redstone 1,7 L (preço informado por Fernando)"
+   },
+   "2026-12-01": {
+    "valor": 126.25,
+    "preco": 132.9,
+    "loja": "Amazon",
+    "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    }
   },
   "alertado": {
@@ -474,7 +480,17 @@
     "preco": 14.25,
     "loja": "Magazine Luiza",
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+   },
+   "2026-12-01": {
+    "valor": 10.44,
+    "preco": 10.99,
+    "loja": "Amazon",
+    "titulo": "Paixão Óleo Corporal Avelã 100 Ml"
    }
+  },
+  "alertado": {
+   "valor": 10.44,
+   "dia": "2026-12-01"
   }
  },
  "torrada": {
@@ -646,6 +662,12 @@
     "preco": 2.68,
     "loja": "Supermercados BH (Matozinhos)",
     "titulo": "Creme de Leite Camponesa TP 200g"
+   },
+   "2026-12-01": {
+    "valor": 8.46,
+    "preco": 8.9,
+    "loja": "Amazon",
+    "titulo": "Creme Deleite Vegetal 200mL - Naveia"
    }
   },
   "alertado": {
@@ -736,6 +758,12 @@
     "preco": 10.99,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-01": {
+    "valor": 10.44,
+    "preco": 10.99,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   }
  },
@@ -778,6 +806,12 @@
    "2026-11-30": {
     "valor": 37.6,
     "preco": 39.58,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-01": {
+    "valor": 37.96,
+    "preco": 39.96,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
@@ -836,6 +870,12 @@
     "preco": 203.4,
     "loja": "Magazine Luiza",
     "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
+   },
+   "2026-12-01": {
+    "valor": 164.74,
+    "preco": 173.41,
+    "loja": "Amazon",
+    "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente"
    }
   },
   "alertado": {
