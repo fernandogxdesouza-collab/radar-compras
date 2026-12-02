@@ -302,10 +302,10 @@
     "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    },
    "2026-12-02": {
-    "valor": 189.91,
-    "preco": 199.9,
-    "loja": "Magazine Luiza",
-    "titulo": "Frigideira Antiaderente Fundo Triplo Redstone 1,7 Litros - PPH240AFR -"
+    "valor": 122.64,
+    "preco": 129.1,
+    "loja": "Amazon",
+    "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    }
   },
   "alertado": {
@@ -494,10 +494,10 @@
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    },
    "2026-12-02": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 8.81,
+    "preco": 9.27,
+    "loja": "Amazon",
+    "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    }
   },
   "alertado": {
@@ -680,6 +680,12 @@
     "preco": 8.9,
     "loja": "Amazon",
     "titulo": "Creme Deleite Vegetal 200mL - Naveia"
+   },
+   "2026-12-02": {
+    "valor": 14.24,
+    "preco": 14.99,
+    "loja": "Amazon",
+    "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
    }
   },
   "alertado": {
@@ -772,6 +778,12 @@
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
    },
    "2026-12-01": {
+    "valor": 10.44,
+    "preco": 10.99,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-02": {
     "valor": 10.44,
     "preco": 10.99,
     "loja": "Amazon",
