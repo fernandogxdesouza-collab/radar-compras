@@ -308,10 +308,10 @@
     "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    },
    "2026-12-03": {
-    "valor": 189.91,
-    "preco": 199.9,
-    "loja": "Magazine Luiza",
-    "titulo": "Frigideira Antiaderente Fundo Triplo Redstone 1,7 Litros - PPH240AFR -"
+    "valor": 126.25,
+    "preco": 132.9,
+    "loja": "Amazon",
+    "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    }
   },
   "alertado": {
@@ -506,10 +506,10 @@
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    },
    "2026-12-03": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 12.34,
+    "preco": 12.99,
+    "loja": "Amazon",
+    "titulo": "Paixão Óleo Corporal Framboesa Negra Com Ação Desodorante Tamanho: 100 Ml (Pacote De 1)"
    }
   },
   "alertado": {
@@ -698,6 +698,12 @@
     "preco": 14.99,
     "loja": "Amazon",
     "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
+   },
+   "2026-12-03": {
+    "valor": 8.46,
+    "preco": 8.9,
+    "loja": "Amazon",
+    "titulo": "Creme Deleite Vegetal 200mL - Naveia"
    }
   },
   "alertado": {
@@ -800,6 +806,12 @@
     "preco": 10.99,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-03": {
+    "valor": 10.44,
+    "preco": 10.99,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   }
  },
@@ -858,8 +870,8 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-03": {
-    "valor": 43.7,
-    "preco": 46.0,
+    "valor": 41.52,
+    "preco": 43.7,
     "loja": "Amazon",
     "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
    }
