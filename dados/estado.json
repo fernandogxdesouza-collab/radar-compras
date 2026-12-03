@@ -306,6 +306,12 @@
     "preco": 129.1,
     "loja": "Amazon",
     "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
+   },
+   "2026-12-03": {
+    "valor": 189.91,
+    "preco": 199.9,
+    "loja": "Magazine Luiza",
+    "titulo": "Frigideira Antiaderente Fundo Triplo Redstone 1,7 Litros - PPH240AFR -"
    }
   },
   "alertado": {
@@ -498,6 +504,12 @@
     "preco": 9.27,
     "loja": "Amazon",
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
+   },
+   "2026-12-03": {
+    "valor": 14.25,
+    "preco": 15.0,
+    "loja": "Magazine Luiza",
+    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    }
   },
   "alertado": {
@@ -844,6 +856,12 @@
     "preco": 41.89,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-03": {
+    "valor": 43.7,
+    "preco": 46.0,
+    "loja": "Amazon",
+    "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
    }
   }
  },
@@ -908,6 +926,12 @@
     "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente"
    },
    "2026-12-02": {
+    "valor": 193.23,
+    "preco": 203.4,
+    "loja": "Magazine Luiza",
+    "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
+   },
+   "2026-12-03": {
     "valor": 193.23,
     "preco": 203.4,
     "loja": "Magazine Luiza",
