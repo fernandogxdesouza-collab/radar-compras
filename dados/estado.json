@@ -314,10 +314,10 @@
     "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    },
    "2026-12-04": {
-    "valor": 189.91,
-    "preco": 199.9,
-    "loja": "Magazine Luiza",
-    "titulo": "Frigideira Antiaderente Fundo Triplo Redstone 1,7 Litros - PPH240AFR -"
+    "valor": 122.64,
+    "preco": 129.1,
+    "loja": "Amazon",
+    "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    }
   },
   "alertado": {
@@ -518,10 +518,10 @@
     "titulo": "Paixão Óleo Corporal Framboesa Negra Com Ação Desodorante Tamanho: 100 Ml (Pacote De 1)"
    },
    "2026-12-04": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 8.83,
+    "preco": 9.29,
+    "loja": "Amazon",
+    "titulo": "Oleo de Milho"
    }
   },
   "alertado": {
@@ -716,6 +716,12 @@
     "preco": 8.9,
     "loja": "Amazon",
     "titulo": "Creme Deleite Vegetal 200mL - Naveia"
+   },
+   "2026-12-04": {
+    "valor": 10.34,
+    "preco": 10.88,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    }
   },
   "alertado": {
@@ -820,6 +826,12 @@
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
    },
    "2026-12-03": {
+    "valor": 10.44,
+    "preco": 10.99,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-04": {
     "valor": 10.44,
     "preco": 10.99,
     "loja": "Amazon",
@@ -968,15 +980,15 @@
     "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
    },
    "2026-12-04": {
-    "valor": 193.23,
-    "preco": 203.4,
-    "loja": "Magazine Luiza",
-    "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
+    "valor": 176.13,
+    "preco": 185.4,
+    "loja": "Amazon",
+    "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente"
    }
   },
   "alertado": {
-   "valor": 193.23,
-   "dia": "2026-12-02"
+   "valor": 176.13,
+   "dia": "2026-12-04"
   }
  }
 }
