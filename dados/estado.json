@@ -320,10 +320,10 @@
     "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    },
    "2026-12-05": {
-    "valor": 162.36,
-    "preco": 170.91,
-    "loja": "Americanas",
-    "titulo": "Frigideira Philco PPH240AFR Revestimento Redstone 1,7L"
+    "valor": 122.64,
+    "preco": 129.1,
+    "loja": "Amazon",
+    "titulo": "Frigideira Cerâmica Antiaderente Revestimento Redstone 5 Camadas Premim"
    }
   },
   "alertado": {
@@ -530,10 +530,10 @@
     "titulo": "Oleo de Milho"
    },
    "2026-12-05": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 11.39,
+    "preco": 11.99,
+    "loja": "Amazon",
+    "titulo": "Óleo De Rícino Natutrat Sos, Skafe"
    }
   },
   "alertado": {
@@ -734,6 +734,12 @@
     "preco": 10.88,
     "loja": "Amazon",
     "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
+   },
+   "2026-12-05": {
+    "valor": 10.34,
+    "preco": 10.88,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    }
   },
   "alertado": {
@@ -848,6 +854,12 @@
     "preco": 10.99,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-05": {
+    "valor": 10.44,
+    "preco": 10.99,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   }
  },
@@ -918,8 +930,8 @@
     "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
    },
    "2026-12-05": {
-    "valor": 43.7,
-    "preco": 46.0,
+    "valor": 41.52,
+    "preco": 43.7,
     "loja": "Amazon",
     "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
    }
@@ -1004,10 +1016,10 @@
     "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente"
    },
    "2026-12-05": {
-    "valor": 193.23,
-    "preco": 203.4,
-    "loja": "Magazine Luiza",
-    "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
+    "valor": 176.13,
+    "preco": 185.4,
+    "loja": "Amazon",
+    "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente"
    }
   },
   "alertado": {
