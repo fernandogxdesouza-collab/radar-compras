@@ -336,6 +336,12 @@
     "preco": 170.91,
     "loja": "Americanas",
     "titulo": "Frigideira Philco PPH240AFR Revestimento Redstone 1,7L"
+   },
+   "2026-12-08": {
+    "valor": 158.95,
+    "preco": 170.91,
+    "loja": "Americanas",
+    "titulo": "Frigideira Philco PPH240AFR Revestimento Redstone 1,7L"
    }
   },
   "alertado": {
@@ -554,6 +560,12 @@
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    },
    "2026-12-07": {
+    "valor": 14.25,
+    "preco": 15.0,
+    "loja": "Magazine Luiza",
+    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+   },
+   "2026-12-08": {
     "valor": 14.25,
     "preco": 15.0,
     "loja": "Magazine Luiza",
@@ -970,6 +982,12 @@
     "preco": 46.0,
     "loja": "Amazon",
     "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
+   },
+   "2026-12-08": {
+    "valor": 44.13,
+    "preco": 46.45,
+    "loja": "Amazon",
+    "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
    }
   }
  },
@@ -1068,11 +1086,17 @@
     "preco": 203.4,
     "loja": "Magazine Luiza",
     "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
+   },
+   "2026-12-08": {
+    "valor": 193.23,
+    "preco": 203.4,
+    "loja": "Magazine Luiza",
+    "titulo": "Fone de Ouvido Bluetooth com Microfone Samsung Galaxy Buds Core"
    }
   },
   "alertado": {
-   "valor": 176.13,
-   "dia": "2026-12-04"
+   "valor": 193.23,
+   "dia": "2026-12-08"
   }
  }
 }
