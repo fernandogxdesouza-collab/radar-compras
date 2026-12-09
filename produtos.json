@@ -78,15 +78,15 @@
       "preco_alvo": null
     },
     {
-      "id": "galaxy-buds-core",
-      "nome": "Galaxy buds core",
+      "id": "philips-tae2146-usb-c",
+      "nome": "Philips TAE2146 USB-C",
       "buscas": [
-        "Galaxy buds core"
+        "Philips TAE2146 USB-C"
       ],
       "exige": [
-        "galaxy",
-        "buds",
-        "core"
+        "philips",
+        "tae2146",
+        "usb-c"
       ],
       "exclui": [],
       "unidade": null,
