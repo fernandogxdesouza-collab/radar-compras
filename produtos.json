@@ -34,13 +34,14 @@
       ]
     },
     {
-      "id": "oleo",
-      "nome": "Óleo",
+      "id": "detergente-ype",
+      "nome": "Detergente Ypê",
       "buscas": [
-        "Óleo"
+        "Detergente Ypê"
       ],
       "exige": [
-        "oleo"
+        "detergente",
+        "ype"
       ],
       "exclui": [],
       "unidade": null,
