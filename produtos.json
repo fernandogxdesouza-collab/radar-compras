@@ -2,38 +2,6 @@
   "alvo_historico_minimo_dias": 7,
   "produtos": [
     {
-      "id": "redstone-1-7l",
-      "nome": "Frigideira Philco Redstone 1,7 L (PPH240AFR)",
-      "buscas": [
-        "frigideira redstone 1,7 litros",
-        "frigideira philco redstone PPH240AFR"
-      ],
-      "exige": [
-        "redstone",
-        "frigideira"
-      ],
-      "exclui": [
-        "peça",
-        "peca",
-        "reposição",
-        "reposicao",
-        "cesto avulso",
-        "filtro"
-      ],
-      "unidade": null,
-      "preco_alvo": null,
-      "categoria": "geral",
-      "manuais": [
-        {
-          "loja": "Mercado Livre",
-          "preco": 109.9,
-          "data": "2026-11-16",
-          "titulo": "Frigideira Philco Redstone 1,7 L (preço informado por Fernando)",
-          "link": "https://lista.mercadolivre.com.br/frigideira-redstone-1-7-litros"
-        }
-      ]
-    },
-    {
       "id": "detergente-ype",
       "nome": "Detergente Ypê",
       "buscas": [
