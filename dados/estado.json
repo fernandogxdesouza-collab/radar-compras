@@ -588,6 +588,12 @@
     "preco": 15.0,
     "loja": "Magazine Luiza",
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+   },
+   "2026-12-11": {
+    "valor": 14.25,
+    "preco": 15.0,
+    "loja": "Magazine Luiza",
+    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    }
   },
   "alertado": {
@@ -914,6 +920,12 @@
     "preco": 10.99,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-11": {
+    "valor": 13.87,
+    "preco": 14.6,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   }
  },
@@ -1016,6 +1028,12 @@
    "2026-12-10": {
     "valor": 38.5,
     "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-11": {
+    "valor": 38.92,
+    "preco": 40.97,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
