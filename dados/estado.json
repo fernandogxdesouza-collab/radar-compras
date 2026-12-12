@@ -594,6 +594,12 @@
     "preco": 9.69,
     "loja": "Amazon",
     "titulo": "Óleo Composto Carmelita 200ml"
+   },
+   "2026-12-12": {
+    "valor": 14.25,
+    "preco": 15.0,
+    "loja": "Magazine Luiza",
+    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    }
   },
   "alertado": {
@@ -1040,6 +1046,12 @@
    "2026-12-11": {
     "valor": 38.5,
     "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-12": {
+    "valor": 38.92,
+    "preco": 40.97,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
