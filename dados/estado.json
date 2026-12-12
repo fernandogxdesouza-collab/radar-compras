@@ -596,15 +596,15 @@
     "titulo": "Óleo Composto Carmelita 200ml"
    },
    "2026-12-12": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 9.21,
+    "preco": 9.69,
+    "loja": "Amazon",
+    "titulo": "Óleo Composto Carmelita 200ml"
    }
   },
   "alertado": {
-   "valor": 8.81,
-   "dia": "2026-12-01"
+   "valor": 9.21,
+   "dia": "2026-12-12"
   }
  },
  "torrada": {
@@ -812,6 +812,12 @@
     "preco": 8.9,
     "loja": "Amazon",
     "titulo": "Piracanjuba - Creme de Leite, 200g, 1 unidade"
+   },
+   "2026-12-12": {
+    "valor": 10.34,
+    "preco": 10.88,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    }
   },
   "alertado": {
@@ -938,6 +944,12 @@
     "preco": 14.6,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-12": {
+    "valor": 14.24,
+    "preco": 14.99,
+    "loja": "Amazon",
+    "titulo": "Ypê Pack Detergente Clear 500ml (6 unidades)"
    }
   }
  },
