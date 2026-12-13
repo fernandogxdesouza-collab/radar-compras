@@ -826,10 +826,10 @@
     "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    },
    "2026-12-13": {
-    "valor": 10.34,
-    "preco": 10.88,
+    "valor": 8.46,
+    "preco": 8.9,
     "loja": "Amazon",
-    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
+    "titulo": "Piracanjuba - Creme de Leite, 200g, 1 unidade"
    }
   },
   "alertado": {
@@ -964,11 +964,15 @@
     "titulo": "Ypê Pack Detergente Clear 500ml (6 unidades)"
    },
    "2026-12-13": {
-    "valor": 14.24,
-    "preco": 14.99,
+    "valor": 9.26,
+    "preco": 9.75,
     "loja": "Amazon",
-    "titulo": "Ypê Pack Detergente Clear 500ml (6 unidades)"
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
+  },
+  "alertado": {
+   "valor": 9.26,
+   "dia": "2026-12-13"
   }
  },
  "anker-soundcore-p30i": {
