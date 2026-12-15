@@ -612,6 +612,12 @@
     "preco": 15.0,
     "loja": "Magazine Luiza",
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+   },
+   "2026-12-15": {
+    "valor": 9.4,
+    "preco": 9.9,
+    "loja": "Amazon",
+    "titulo": "O Óleo de Lorenzo"
    }
   },
   "alertado": {
@@ -836,6 +842,12 @@
     "preco": 8.9,
     "loja": "Amazon",
     "titulo": "Piracanjuba - Creme de Leite, 200g, 1 unidade"
+   },
+   "2026-12-15": {
+    "valor": 10.34,
+    "preco": 10.88,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    }
   },
   "alertado": {
@@ -974,6 +986,12 @@
     "preco": 9.75,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-15": {
+    "valor": 17.04,
+    "preco": 17.94,
+    "loja": "Amazon",
+    "titulo": "Ypê Pack Detergente Clear 500ml (6 unidades)"
    }
   },
   "alertado": {
@@ -1104,6 +1122,12 @@
    "2026-12-14": {
     "valor": 38.1,
     "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-15": {
+    "valor": 38.92,
+    "preco": 40.97,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
