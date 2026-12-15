@@ -614,15 +614,15 @@
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    },
    "2026-12-15": {
-    "valor": 9.4,
-    "preco": 9.9,
+    "valor": 8.81,
+    "preco": 9.27,
     "loja": "Amazon",
-    "titulo": "O Óleo de Lorenzo"
+    "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    }
   },
   "alertado": {
-   "valor": 9.21,
-   "dia": "2026-12-12"
+   "valor": 8.81,
+   "dia": "2026-12-15"
   }
  },
  "torrada": {
@@ -988,10 +988,10 @@
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
    },
    "2026-12-15": {
-    "valor": 17.04,
-    "preco": 17.94,
+    "valor": 9.26,
+    "preco": 9.75,
     "loja": "Amazon",
-    "titulo": "Ypê Pack Detergente Clear 500ml (6 unidades)"
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   },
   "alertado": {
@@ -1126,8 +1126,8 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-15": {
-    "valor": 38.92,
-    "preco": 40.97,
+    "valor": 38.5,
+    "preco": 40.53,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
