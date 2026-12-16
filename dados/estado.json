@@ -618,6 +618,12 @@
     "preco": 9.27,
     "loja": "Amazon",
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
+   },
+   "2026-12-16": {
+    "valor": 11.88,
+    "preco": 12.51,
+    "loja": "Amazon",
+    "titulo": "Óleo de Alecrim Soft Hair 55ml"
    }
   },
   "alertado": {
@@ -848,6 +854,12 @@
     "preco": 10.88,
     "loja": "Amazon",
     "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
+   },
+   "2026-12-16": {
+    "valor": 10.34,
+    "preco": 10.88,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    }
   },
   "alertado": {
@@ -992,6 +1004,12 @@
     "preco": 9.75,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-16": {
+    "valor": 9.26,
+    "preco": 9.75,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   },
   "alertado": {
@@ -1128,6 +1146,12 @@
    "2026-12-15": {
     "valor": 38.5,
     "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-16": {
+    "valor": 38.92,
+    "preco": 40.97,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
