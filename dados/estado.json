@@ -624,6 +624,12 @@
     "preco": 12.51,
     "loja": "Amazon",
     "titulo": "Óleo de Alecrim Soft Hair 55ml"
+   },
+   "2026-12-17": {
+    "valor": 14.1,
+    "preco": 15.0,
+    "loja": "Magazine Luiza",
+    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    }
   },
   "alertado": {
@@ -1150,6 +1156,12 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-16": {
+    "valor": 38.5,
+    "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-17": {
     "valor": 38.5,
     "preco": 40.53,
     "loja": "KaBuM!",
