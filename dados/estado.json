@@ -630,6 +630,12 @@
     "preco": 15.0,
     "loja": "Magazine Luiza",
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+   },
+   "2026-12-18": {
+    "valor": 11.39,
+    "preco": 11.99,
+    "loja": "Amazon",
+    "titulo": "Óleo Capilar de Rícino Farmax, 100ml"
    }
   },
   "alertado": {
@@ -866,6 +872,12 @@
     "preco": 10.88,
     "loja": "Amazon",
     "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
+   },
+   "2026-12-18": {
+    "valor": 9.11,
+    "preco": 9.59,
+    "loja": "Amazon",
+    "titulo": "Piracanjuba - Creme de Leite, 200g, 1 unidade"
    }
   },
   "alertado": {
@@ -1016,11 +1028,17 @@
     "preco": 9.75,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-18": {
+    "valor": 9.26,
+    "preco": 9.75,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   },
   "alertado": {
    "valor": 9.26,
-   "dia": "2026-12-13"
+   "dia": "2026-12-18"
   }
  },
  "anker-soundcore-p30i": {
@@ -1162,6 +1180,12 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-17": {
+    "valor": 38.5,
+    "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-18": {
     "valor": 38.5,
     "preco": 40.53,
     "loja": "KaBuM!",
