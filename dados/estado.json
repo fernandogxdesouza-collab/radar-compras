@@ -636,6 +636,12 @@
     "preco": 9.27,
     "loja": "Amazon",
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
+   },
+   "2026-12-19": {
+    "valor": 14.25,
+    "preco": 15.0,
+    "loja": "Magazine Luiza",
+    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    }
   },
   "alertado": {
@@ -1034,6 +1040,12 @@
     "preco": 9.75,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-19": {
+    "valor": 17.04,
+    "preco": 17.94,
+    "loja": "Amazon",
+    "titulo": "Ypê Pack Detergente Neutro 500ml (6 unidades)"
    }
   },
   "alertado": {
@@ -1188,6 +1200,12 @@
    "2026-12-18": {
     "valor": 38.5,
     "preco": 40.53,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-19": {
+    "valor": 38.92,
+    "preco": 40.97,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
