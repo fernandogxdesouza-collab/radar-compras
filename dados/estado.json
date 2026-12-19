@@ -638,15 +638,15 @@
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    },
    "2026-12-19": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 8.83,
+    "preco": 9.29,
+    "loja": "Amazon",
+    "titulo": "Oleo de Milho"
    }
   },
   "alertado": {
-   "valor": 8.81,
-   "dia": "2026-12-15"
+   "valor": 8.83,
+   "dia": "2026-12-19"
   }
  },
  "torrada": {
@@ -884,6 +884,12 @@
     "preco": 9.59,
     "loja": "Amazon",
     "titulo": "Piracanjuba - Creme de Leite, 200g, 1 unidade"
+   },
+   "2026-12-19": {
+    "valor": 10.34,
+    "preco": 10.88,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
    }
   },
   "alertado": {
@@ -1204,8 +1210,8 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-19": {
-    "valor": 38.92,
-    "preco": 40.97,
+    "valor": 38.5,
+    "preco": 40.53,
     "loja": "KaBuM!",
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    }
