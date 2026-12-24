@@ -662,10 +662,10 @@
     "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
    },
    "2026-12-23": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 11.39,
+    "preco": 11.99,
+    "loja": "Amazon",
+    "titulo": "Óleo Capilar de Rícino Farmax, 100ml"
    }
   },
   "alertado": {
@@ -920,6 +920,12 @@
     "preco": 10.88,
     "loja": "Amazon",
     "titulo": "Creme de Leite Uht Leve Zero Lactose 200G"
+   },
+   "2026-12-23": {
+    "valor": 17.31,
+    "preco": 18.22,
+    "loja": "Amazon",
+    "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
    }
   },
   "alertado": {
@@ -1098,6 +1104,12 @@
    "2026-12-22": {
     "valor": 9.26,
     "preco": 9.75,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-23": {
+    "valor": 13.87,
+    "preco": 14.6,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
