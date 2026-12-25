@@ -672,11 +672,17 @@
     "preco": 9.9,
     "loja": "Amazon",
     "titulo": "O Óleo de Lorenzo"
+   },
+   "2026-12-25": {
+    "valor": 9.0,
+    "preco": 9.47,
+    "loja": "Amazon",
+    "titulo": "Óleo De Abacate Natutrat Sos, Skafe"
    }
   },
   "alertado": {
-   "valor": 8.83,
-   "dia": "2026-12-19"
+   "valor": 9.0,
+   "dia": "2026-12-25"
   }
  },
  "torrada": {
@@ -938,6 +944,12 @@
     "preco": 16.62,
     "loja": "Amazon",
     "titulo": "Creme de Leite UHT Leve Italac Food Service 1kg"
+   },
+   "2026-12-25": {
+    "valor": 15.79,
+    "preco": 16.62,
+    "loja": "Amazon",
+    "titulo": "Creme de Leite UHT Leve Italac Food Service 1kg"
    }
   },
   "alertado": {
@@ -1130,6 +1142,12 @@
     "preco": 14.6,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-25": {
+    "valor": 13.87,
+    "preco": 14.6,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   },
   "alertado": {
@@ -1318,6 +1336,12 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-24": {
+    "valor": 38.66,
+    "preco": 40.7,
+    "loja": "Amazon",
+    "titulo": "PHILIPS, Fone de Ouvido com Microfone, TAE2146BK/00, Com fio USB-C de 1,2 metros, Intra-auricular, Preto"
+   },
+   "2026-12-25": {
     "valor": 38.66,
     "preco": 40.7,
     "loja": "Amazon",
