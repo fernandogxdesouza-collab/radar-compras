@@ -690,6 +690,12 @@
     "preco": 9.47,
     "loja": "Amazon",
     "titulo": "Skafe Óleo De Abacate Natutrat Sos"
+   },
+   "2026-12-28": {
+    "valor": 9.02,
+    "preco": 9.49,
+    "loja": "Amazon",
+    "titulo": "Oleo de Girassol"
    }
   },
   "alertado": {
@@ -974,6 +980,12 @@
     "preco": 18.22,
     "loja": "Amazon",
     "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
+   },
+   "2026-12-28": {
+    "valor": 17.31,
+    "preco": 18.22,
+    "loja": "Amazon",
+    "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
    }
   },
   "alertado": {
@@ -1184,6 +1196,12 @@
     "preco": 14.6,
     "loja": "Amazon",
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-28": {
+    "valor": 13.87,
+    "preco": 14.6,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
    }
   },
   "alertado": {
@@ -1390,6 +1408,12 @@
     "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
    },
    "2026-12-27": {
+    "valor": 38.92,
+    "preco": 40.97,
+    "loja": "KaBuM!",
+    "titulo": "Fone De Ouvido Philips Usb-c 20.000hz 32ohm 1,2m Preto - Tae2146"
+   },
+   "2026-12-28": {
     "valor": 38.92,
     "preco": 40.97,
     "loja": "KaBuM!",
