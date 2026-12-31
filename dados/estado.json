@@ -704,15 +704,15 @@
     "titulo": "Oleo de Girassol"
    },
    "2026-12-30": {
-    "valor": 9.49,
-    "preco": 9.99,
+    "valor": 8.81,
+    "preco": 9.27,
     "loja": "Amazon",
-    "titulo": "Óleo Corporal Ameixa Farmax 100ml"
+    "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    }
   },
   "alertado": {
-   "valor": 9.0,
-   "dia": "2026-12-25"
+   "valor": 8.81,
+   "dia": "2026-12-30"
   }
  },
  "torrada": {
