@@ -710,10 +710,10 @@
     "titulo": "Óleo de Girassol Cicatrizante, Transparente, Demaex, 200 ml"
    },
    "2026-12-31": {
-    "valor": 14.25,
-    "preco": 15.0,
-    "loja": "Magazine Luiza",
-    "titulo": "Óleo Lubrificante Multiuso 100 ml Singer"
+    "valor": 9.0,
+    "preco": 9.47,
+    "loja": "Amazon",
+    "titulo": "Skafe Óleo De Abacate Natutrat Sos"
    }
   },
   "alertado": {
@@ -1016,6 +1016,12 @@
     "preco": 18.22,
     "loja": "Amazon",
     "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
+   },
+   "2026-12-31": {
+    "valor": 17.31,
+    "preco": 18.22,
+    "loja": "Amazon",
+    "titulo": "Piracanjuba Creme De Leite Bate Chantilly 200G"
    }
   },
   "alertado": {
@@ -1240,6 +1246,12 @@
     "titulo": "Ypê Detergente Concentrado Antibac 416g"
    },
    "2026-12-30": {
+    "valor": 13.87,
+    "preco": 14.6,
+    "loja": "Amazon",
+    "titulo": "Ypê Detergente Concentrado Antibac 416g"
+   },
+   "2026-12-31": {
     "valor": 13.87,
     "preco": 14.6,
     "loja": "Amazon",
